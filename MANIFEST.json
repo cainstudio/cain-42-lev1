@@ -1,0 +1,13 @@
+{
+ "schema": "cain42.study.manifest.v1",
+ "study": "lev1",
+ "files": {
+  "rows_shard0.json": "e5075fd04bf1c3aed5ea3d0a8478ee851f90810450af36036c06df7fd1c75b70",
+  "rows_shard2.json": "d198ca53d69810701e1706b3a3c614329e11a482776a960b1393163829ea160e",
+  "LEV1_RESULT.json": "af7368350933171fe512f159ca5402903f18a43ed0753a5ee6cc75ba3cdee664",
+  "rows_shard1.json": "f06583a216c18e79f3b89142e46fd7f9e16dade7abc6226d2ebe36bf6444d427",
+  "LEV1_PREREGISTRATION.json": "86a4ccbf899e969444b886c5830ea5cd7bb216708a0587c2a995fa6b147800ca",
+  "SALTS.private.json": "0d87ec60b597db533d29bd498a7e54fdbb46fc7db6eaff41de0cd7a3e91c6208"
+ },
+ "count": 6
+}
